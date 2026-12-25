@@ -7,23 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ja</language>
-    <lastBuildDate>Fri, 18 Dec 2026 19:13:41 +0900</lastBuildDate>
-    <item>
-      <title>SMBC China Monthly 第197号（2021年11月）</title>
-      <link>https://www.smbc.co.jp/hojin/international/resources/pdf/CM202111_01.pdf</link>
-      <description>●経済トピックス①: 電力不足が中国経済の足かせに / 日本総合研究所主任研究員 関 辰一
-●経済トピックス②: 中国 内需の低迷で景気減速が鮮明に / 日本総合研究所主任研究員 佐野 淳也
-●経済トピックス③: 北京が証券取引所を設立へ / みらいコンサルティンググループ 深セン法人（唯来企業管理諮詢深セン有限公司）副総経理 姜 香花
-●経済トピックス④: 中国大型連休、新エネルギー車の困惑 / みらいコンサルティンググループ 深セン法人（唯来企業管理諮詢深セン有限公司）副総経理 姜 香花
-●税関関連情報: 企業グループ加工貿易監督管理モデルが中国全国へ拡大 / TJCCコンサルティング グループ副総経理 劉 航
-●人事・労務関連情報: 第2回 コロナ禍における中国、APAC駐在員処遇調査 / PERSOLKELLY China Co., Ltd.英創人材服務（上海）有限公司
-●税務レポート: 中国駐在員の個人所得税に直接的な影響ある重要規定〜改正「個人所得税法」の移行措置の終了／高度人材に対する還付政策〜 / 株式会社マイツ 米国公認会計士 古谷 純子
-●法務レポート: 中国における個人情報保護法 / 弁護士法人キャストグローバル 弁護士中小企業診断士 金藤 力
-●マクロ経済レポート: 中国経済展望 / 日本総合研究所 調査部主任研究員 関 辰一
-●為替情報　通貨見通し: ■中国人民元　■台湾ドル　■香港ドル / 三井住友銀行　アジア・大洋州トレジャリー部（シンガポール駐在）エコノミスト　阿部 良太</description>
-      <guid isPermaLink="false">https://www.smbc.co.jp/hojin/international/resources/pdf/CM202111_01.pdf</guid>
-      <pubDate>Fri, 12 Nov 2021 00:00:00 +0900</pubDate>
-    </item>
+    <lastBuildDate>Fri, 25 Dec 2026 20:16:12 +0900</lastBuildDate>
     <item>
       <title>SMBC China Monthly 第198号（2021年12月）</title>
       <link>https://www.smbc.co.jp/hojin/international/resources/pdf/CM202112_01.pdf</link>
@@ -673,6 +657,18 @@
 ●為替情報　通貨見通し: ■中国人民元　■香港ドル　■新台湾ドル / 三井住友銀行　市場営業統括部エコノミスト　張 博涵</description>
       <guid isPermaLink="false">https://www.smbc.co.jp/hojin/international/resources/pdf/CM202601_10.pdf</guid>
       <pubDate>Tue, 27 Oct 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>SMBC China Monthly 第248号（2026年12月・2027年1月）</title>
+      <link>https://www.smbc.co.jp/hojin/international/resources/pdf/CM202601_12.pdf</link>
+      <description>●経済トピックス: 中国 国内外に不均衡拡大リスクを抱える中国経済 / 日本総合研究所　調査部研究員　古宮 大夢
+●税関関連情報: 両用品目輸出規制に関する商務部・税関総署の質疑・鑑別業務に新たな変更 / TJCCコンサルティンググループ副総経理　劉 航
+●法務レポート: 反越境腐敗法 / 弁護士法人キャストグローバル弁護士　金藤 力
+●人事・労務関連情報: 中国での試用期間における人材見極め――日本との違いを理解する / PERSOLYC China Co., Ltd. 英創人材服務（上海）有限公司Senior Director 井手 寛暁
+●マクロ経済レポート: 中国経済展望 / 日本総合研究所　調査部古宮 大夢
+●為替情報　通貨見通し: ■中国人民元　■香港ドル　■新台湾ドル / 三井住友銀行　市場営業統括部エコノミスト　張 博涵</description>
+      <guid isPermaLink="false">https://www.smbc.co.jp/hojin/international/resources/pdf/CM202601_12.pdf</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0900</pubDate>
     </item>
   </channel>
 </rss>
